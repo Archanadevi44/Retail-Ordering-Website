@@ -1,0 +1,305 @@
+﻿@model RetailOrdering.MVC.Models.Admin.DashboardViewModel
+
+<div class="container mt-4">
+
+    <!-- ================= HEADER ================= -->
+    <h2 class="dashboard-title">Admin Dashboard 🚀</h2>
+
+    <!-- ================= STATS ================= -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card p-4 text-center">
+                <h5>Total Orders</h5>
+                <h2>@Model.TotalOrders</h2>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card p-4 text-center">
+                <h5>Total Revenue</h5>
+                <h2>₹@Model.TotalRevenue</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= GRID ================= -->
+    <div class="row text-center mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card-box bg-products" onclick="showSection('products')">
+                <h5>Manage Products</h5>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card-box bg-orders" onclick="showSection('orders')">
+                <h5>Order History</h5>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card-box bg-coupons" onclick="showSection('coupons')">
+                <h5>Coupons</h5>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card-box bg-reviews" onclick="showSection('reviews')">
+                <h5>Ratings</h5>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card-box bg-seasonal" onclick="showSection('seasonal')">
+                <h5>Seasonal Offers</h5>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= PRODUCTS ================= -->
+    <div id="products" class="section-box">
+        <h4>Manage Products</h4>
+
+        <!-- ADD BUTTON -->
+        <button type="button" class="btn btn-success mb-3" onclick="toggleAddProductForm()">+ Add Product</button>
+
+        <!-- ADD PRODUCT FORM -->
+        <div id="addProductForm" style="display:none;" class="card p-3 mb-4">
+            <h5>Add Product</h5>
+            <form method="post" asp-action="CreateProduct" asp-controller="Admin">
+                <div class="row">
+                    <div class="col-md-6">
+                        <input name="Name" class="form-control mb-2" placeholder="Product Name" required />
+                    </div>
+                    <div class="col-md-6">
+                        <input name="Price" class="form-control mb-2" placeholder="Price" required />
+                    </div>
+                </div>
+
+                <textarea name="Description" class="form-control mb-2" placeholder="Description"></textarea>
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <input name="CategoryId" class="form-control mb-2" placeholder="Category Id" />
+                    </div>
+                    <div class="col-md-4">
+                        <input name="BrandId" class="form-control mb-2" placeholder="Brand Id" />
+                    </div>
+                    <div class="col-md-4">
+                        <input name="StockQuantity" class="form-control mb-2" placeholder="Stock" />
+                    </div>
+                </div>
+
+                <input name="ImageUrl" class="form-control mb-2" placeholder="Image URL" />
+
+                <button class="btn btn-primary">Save Product</button>
+            </form>
+        </div>
+
+        <!-- PRODUCT CARDS -->
+        <div class="row">
+            @if (Model.Products != null && Model.Products.Any())
+            {
+                foreach (var p in Model.Products)
+                {
+                    <div class="col-md-3 mb-4">
+                        <div class="card product-card">
+                            <img src="@p.ImageUrl" class="card-img-top product-img" onerror="this.src='/images/no-image.png'" />
+                            <div class="card-body text-center">
+                                <h6>@p.Name</h6>
+                                <p class="text-success fw-bold">₹@p.Price</p>
+                                <p class="text-muted small">Stock: @p.StockQuantity</p>
+                                <div class="d-flex justify-content-center gap-2">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <p class="text-center">No Products Available</p>
+            }
+        </div>
+    </div>
+
+    <!-- ================= ORDERS ================= -->
+    <div id="orders" class="section-box">
+        <h4>Order History</h4>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Orders != null && Model.Orders.Any())
+                {
+                    foreach (var o in Model.Orders)
+                    {
+                        <tr>
+                            <td>@o.OrderId</td>
+                            <td>@o.Status</td>
+                            <td>₹@o.TotalAmount</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="3" class="text-center">No Orders Found</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ================= COUPONS ================= -->
+    <div id="coupons" class="section-box">
+        <h4>Create Coupon</h4>
+        <form method="post" asp-action="CreateCoupon" asp-controller="Admin">
+            @Html.AntiForgeryToken()
+            <input name="Code" class="form-control mb-2" placeholder="Code" required />
+            <input name="DiscountAmount" type="number" step="0.01" class="form-control mb-2" placeholder="Discount Amount" required />
+            <input name="ExpiryDate" type="date" class="form-control mb-2" required />
+            <button class="btn btn-primary">Create</button>
+        </form>
+        <hr />
+        <h5>Existing Coupons</h5>
+        <ul>
+            @if (Model.Coupons != null && Model.Coupons.Any())
+            {
+                foreach (var c in Model.Coupons)
+                {
+                    <li>@c.Code - ₹@c.DiscountAmount</li>
+                }
+            }
+            else
+            {
+                <li>No Coupons Available</li>
+            }
+        </ul>
+    </div>
+
+    <!-- ================= REVIEWS ================= -->
+    <div id="reviews" class="section-box">
+        <h4>Ratings & Reviews</h4>
+        @if (Model.Reviews != null && Model.Reviews.Any())
+        {
+            foreach (var r in Model.Reviews)
+            {
+                <div class="card mb-2 p-2">
+                    <strong>@r.UserName</strong>
+                    <span>⭐ @r.Rating</span>
+                    <p>@r.Comment</p>
+                </div>
+            }
+        }
+        else
+        {
+            <p>No Reviews Yet</p>
+        }
+    </div>
+
+    <!-- ================= SEASONAL ================= -->
+    <div id="seasonal" class="section-box">
+        <h4>Seasonal Offers</h4>
+        <form method="post">
+            <input class="form-control mb-2" placeholder="Product ID" />
+            <input class="form-control mb-2" placeholder="Discount %" />
+            <input type="date" class="form-control mb-2" />
+            <input type="date" class="form-control mb-2" />
+            <button class="btn btn-danger">Apply Offer</button>
+        </form>
+        <hr />
+        <h5>Active Offers</h5>
+        <ul>
+            @if (Model.SeasonalOffers != null && Model.SeasonalOffers.Any())
+            {
+                foreach (var s in Model.SeasonalOffers)
+                {
+                    <li>Product @s.ProductId - @s.DiscountPercentage %</li>
+                }
+            }
+            else
+            {
+                <li>No Offers Available</li>
+            }
+        </ul>
+    </div>
+
+</div>
+
+<!-- ================= STYLES ================= -->
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .dashboard-title {
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .card-box {
+        border-radius: 12px;
+        padding: 20px;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+        text-align: center;
+    }
+
+        .card-box:hover {
+            transform: scale(1.05);
+        }
+
+    .bg-products {
+        background: linear-gradient(135deg, #11998e, #38ef7d);
+    }
+
+    .bg-orders {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .bg-coupons {
+        background: linear-gradient(135deg, #f7971e, #ffd200);
+    }
+
+    .bg-reviews {
+        background: linear-gradient(135deg, #fc4a1a, #f7b733);
+    }
+
+    .bg-seasonal {
+        background: linear-gradient(135deg, #ee0979, #ff6a00);
+    }
+
+    .section-box {
+        display: none;
+        margin-top: 30px;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+        max-height: 150px;
+        object-fit: contain;
+    }
+
+    table {
+        width: 100%;
+    }
+</style>
+
+<!-- ================= SCRIPTS ================= -->
+<script>
+    function showSection(id) {
+        document.querySelectorAll(".section-box").forEach(div => div.style.display = "none");
+        document.getElementById(id).style.display = "block";
+    }
+
+    function toggleAddProductForm() {
+        const form = document.getElementById("addProductForm");
+        form.style.display = (form.style.display === "none") ? "block" : "none";
+    }
+</script>

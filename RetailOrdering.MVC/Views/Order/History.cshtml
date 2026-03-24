@@ -1,0 +1,15 @@
+﻿@model List<RetailOrdering.MVC.Models.Order.OrderViewModel>
+
+<div class="container mt-4">
+    <h3>Order History</h3>
+
+    @foreach (var o in Model)
+    {
+        <div class="card p-3 mb-2">
+            <h5>Order #@o.OrderId</h5>
+            <p>Status: @o.Status</p>
+            <p>Total: ₹@o.TotalAmount</p>
+        </div>
+    }
+</div>
+

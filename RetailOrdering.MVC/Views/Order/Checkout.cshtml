@@ -1,0 +1,17 @@
+﻿@model RetailOrdering.MVC.Models.Order.CheckoutViewModel
+
+<div class="container mt-4">
+    <h3>Checkout</h3>
+
+    @foreach (var item in Model.Items)
+    {
+        <p>@item.ProductName - ₹@item.Total</p>
+    }
+
+    <h4>Total: ₹@Model.TotalAmount</h4>
+
+    <form asp-action="PlaceOrder">
+        <input asp-for="CouponCode" placeholder="Coupon Code" class="form-control mb-2" />
+        <button class="btn btn-primary">Place Order</button>
+    </form>
+</div>

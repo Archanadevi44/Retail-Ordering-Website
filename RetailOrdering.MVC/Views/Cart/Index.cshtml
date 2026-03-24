@@ -1,0 +1,27 @@
+﻿@model RetailOrdering.MVC.Models.Cart.CartViewModel
+
+<div class="container mt-4">
+    <h3>Your Cart</h3>
+
+    @foreach (var item in Model.Items)
+    {
+        <div class="card p-3 mb-2">
+            <h5>@item.ProductName</h5>
+            <p>₹@item.Price x @item.Quantity</p>
+
+            <form asp-action="Update" method="post">
+                <input type="hidden" name="CartItemId" value="@item.CartItemId" />
+                <input type="number" name="Quantity" value="@item.Quantity" />
+                <button class="btn btn-primary btn-sm">Update</button>
+            </form>
+
+            <a asp-action="Remove" asp-route-cartItemId="@item.CartItemId" class="btn btn-danger btn-sm mt-2">Remove</a>
+        </div>
+    }
+
+    <h4>Total: ₹@Model.TotalAmount</h4>
+
+    <a asp-controller="Order" asp-action="Checkout" class="btn btn-success">Checkout</a>
+</div>
+
+

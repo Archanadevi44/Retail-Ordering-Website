@@ -1,0 +1,1870 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\interfaces\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\interfaces\\iapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\migrations\\20260324071806_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\migrations\\20260324071806_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\coupon\\createcouponviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\coupon\\createcouponviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\couponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\couponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\interfaces\\icouponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\interfaces\\icouponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\couponscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\couponscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Coupons.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\createproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\createproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\order\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\order\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\admin\\manageproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\admin\\manageproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\admin\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\admin\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Categories.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\updateseasonalofferviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\updateseasonalofferviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Brands.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\auth\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\auth\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\configurations\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\configurations\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\interfaces\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\interfaces\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\review\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\product\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\product\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\product\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\order\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\order\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\order\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\order\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\order\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\order\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\coupon\\createcoupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\coupon\\createcoupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\coupon\\applycoupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\coupon\\applycoupondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\cart\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\cart\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\interface\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\interface\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\repositories\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\repositories\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\product\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\productfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\productfilterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\updateproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\updateproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\review\\createreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\review\\createreviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\review\\reviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\review\\reviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\coupon\\applycouponviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\coupon\\applycouponviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\order\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\order\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\order\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\order\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\order\\orderitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\order\\orderitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\cart\\addtocartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\cart\\addtocartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\cart\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\cart\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\cart\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\cart\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\cart\\cartresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\cart\\cartresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\cart\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.api\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504D203B-0B1D-4467-90AA-7EEC161D6D0E}|RetailOrdering.API\\RetailOrdering.API.csproj|solutionrelative:retailordering.api\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\admin\\coupons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\models\\product\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\models\\product\\productdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|c:\\users\\deepi\\source\\repos\\retailordering\\retailordering.mvc\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF228CF-9438-4DFE-8ED2-E9FEEA58FCA8}|RetailOrdering.MVC\\RetailOrdering.MVC.csproj|solutionrelative:retailordering.mvc\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 251,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260324071806_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Migrations\\20260324071806_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Migrations\\20260324071806_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Migrations\\20260324071806_InitialCreate.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Migrations\\20260324071806_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T07:18:06.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Brand.cs*",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Brand.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:00.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T09:40:00.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwEcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T09:10:30.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IApiService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\Interfaces\\IApiService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\Interfaces\\IApiService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\Interfaces\\IApiService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\Interfaces\\IApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:23:49.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\ApiService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:23:52.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:58:59.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAADwv9kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:37:57.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:58:33.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Program.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Program.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Program.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Program.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAUwJ0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:31:00.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Program.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Program.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:06:48.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\AdminService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\AdminService.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:50:00.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IAdminService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IAdminService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:48:54.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:01:22.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\AdminService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\AdminService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAD4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:04:30.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateCouponViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Coupon\\CreateCouponViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Coupon\\CreateCouponViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Coupon\\CreateCouponViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Coupon\\CreateCouponViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:26:27.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAUwKMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:46.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswEsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:00:50.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\appsettings.json",
+              "RelativeToolTip": "RetailOrdering.MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T10:42:05.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T09:44:25.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CouponRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\CouponRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\CouponRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\CouponRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\CouponRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:53:08.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICouponRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\ICouponRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\Interfaces\\ICouponRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\ICouponRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\Interfaces\\ICouponRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:52:13.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CouponsController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\CouponsController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\CouponsController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\CouponsController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\CouponsController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:38:08.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\CouponService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\CouponService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\CouponService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\CouponService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:50:10.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\OrderService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\OrderService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwDgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:49:51.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:00:58.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "dbo.Coupons [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Coupons.sql",
+              "ToolTip": "dbo.Coupons [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T11:38:05.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:37:27.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:37:37.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:37:47.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:37:13.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\CreateProductViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\CreateProductViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\CreateProductViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\CreateProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:28:05.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:02:34.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:05:58.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:08.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Order\\History.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Order\\History.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Order\\History.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Order\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:37.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Order\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Order\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Order\\Checkout.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Order\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:28.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:17.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\ReviewService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\ReviewService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:50:19.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\ProductService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\ProductService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:04:07.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ManageProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\ManageProducts.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Admin\\ManageProducts.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\ManageProducts.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Admin\\ManageProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:06:55.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\AuthService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:03:59.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Admin\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Admin\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Admin\\DashboardViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Admin\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:02:59.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "dbo.Products [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "dbo.Products [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T10:20:23.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "dbo.Categories [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Categories.sql",
+              "ToolTip": "dbo.Categories [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T10:18:51.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UpdateSeasonalOfferViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\UpdateSeasonalOfferViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\UpdateSeasonalOfferViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\UpdateSeasonalOfferViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\UpdateSeasonalOfferViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:09:42.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SessionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Helpers\\SessionHelper.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Helpers\\SessionHelper.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Helpers\\SessionHelper.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Helpers\\SessionHelper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:07:34.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Auth\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Auth\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Auth\\RegisterViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Auth\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:02:26.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "dbo.Brands [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Brands.sql",
+              "ToolTip": "dbo.Brands [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T09:38:28.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:59:19.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Configurations\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Configurations\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Configurations\\JwtSettings.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Configurations\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:00:12.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:38:19.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\ReviewRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\ReviewRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\ReviewRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:53:16.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\Interfaces\\IReviewRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IReviewRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\Interfaces\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:52:21.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IReviewService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\IReviewService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IReviewService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:49:11.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Review.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:55:00.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateReviewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Review\\CreateReviewDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Review\\CreateReviewDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Review\\CreateReviewDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Review\\CreateReviewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:58:03.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ECommerceDB/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T08:50:32.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IOrderService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IOrderService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:48:46.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:52:44.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "SQLQuery2.sql",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T08:37:09.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:51:34.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ICouponService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\ICouponService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\ICouponService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\ICouponService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\ICouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:49:03.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ProductUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductUpdateDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Product\\ProductUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductUpdateDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Product\\ProductUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:50.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ProductCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductCreateDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Product\\ProductCreateDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductCreateDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Product\\ProductCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:40.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "OrderResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\OrderResponseDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Order\\OrderResponseDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\OrderResponseDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Order\\OrderResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:35.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "OrderItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\OrderItemDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Order\\OrderItemDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\OrderItemDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Order\\OrderItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:20:49.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CreateOrderDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\CreateOrderDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Order\\CreateOrderDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Order\\CreateOrderDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Order\\CreateOrderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:27.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CreateCouponDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Coupon\\CreateCouponDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Coupon\\CreateCouponDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Coupon\\CreateCouponDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Coupon\\CreateCouponDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:43.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ApplyCouponDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Coupon\\ApplyCouponDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Coupon\\ApplyCouponDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Coupon\\ApplyCouponDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Coupon\\ApplyCouponDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:50.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "UpdateCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\UpdateCartDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Cart\\UpdateCartDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\UpdateCartDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Cart\\UpdateCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:13.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IProductService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\IProductService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\IProductService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:48:30.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:52:32.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\ProductService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:49:32.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:51:21.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\ICartService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\Interface\\ICartService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\Interface\\ICartService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\Interface\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:48:38.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Services\\CartService.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Services\\CartService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:49:41.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:52:53.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Repositories\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Repositories\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Repositories\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:51:43.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-24T07:28:00.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ProductResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductResponseDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Product\\ProductResponseDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Product\\ProductResponseDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Product\\ProductResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:57.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Product.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Product.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:53:43.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20260324071520_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Migrations\\20260324071520_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T07:15:20.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Coupon.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Coupon.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Coupon.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:52.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\CartItem.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:17.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Order.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:25.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\OrderItem.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:34.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ProductFilterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductFilterViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\ProductFilterViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductFilterViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\ProductFilterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:28:38.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "UpdateProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\UpdateProductViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\UpdateProductViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\UpdateProductViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\UpdateProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:28:23.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "ReviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Review\\ReviewViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Review\\ReviewViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Review\\ReviewViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Review\\ReviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:27:28.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "CreateReviewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Review\\CreateReviewViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Review\\CreateReviewViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Review\\CreateReviewViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Review\\CreateReviewViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:27:08.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "ApplyCouponViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Coupon\\ApplyCouponViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Coupon\\ApplyCouponViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Coupon\\ApplyCouponViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Coupon\\ApplyCouponViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:26:02.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Order\\CheckoutViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\CheckoutViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Order\\CheckoutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:25:20.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Order\\OrderViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\OrderViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Order\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:24:58.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "OrderItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\OrderItemViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Order\\OrderItemViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Order\\OrderItemViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Order\\OrderItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:24:38.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "AddToCartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\AddToCartViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Cart\\AddToCartViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\AddToCartViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Cart\\AddToCartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:23:56.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Cart\\CartItemViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\CartItemViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Cart\\CartItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:23:31.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "CartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\CartViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Cart\\CartViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Cart\\CartViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Cart\\CartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:02:50.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "CartResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\CartResponseDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Cart\\CartResponseDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\CartResponseDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Cart\\CartResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:19.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "AddToCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\AddToCartDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Cart\\AddToCartDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Cart\\AddToCartDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Cart\\AddToCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:57:05.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "AuthResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Auth\\AuthResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:31.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Auth\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\LoginDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Auth\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:24.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\DTOs\\Auth\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\DTOs\\Auth\\RegisterDTO.cs",
+              "RelativeToolTip": "RetailOrdering.API\\DTOs\\Auth\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:56:16.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Cart.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:09.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Category.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:53:52.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\User.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:53:35.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.API\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.API\\Models\\Payment.cs",
+              "RelativeToolTip": "RetailOrdering.API\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T05:54:43.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "Coupons.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Coupons.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Admin\\Coupons.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Coupons.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Admin\\Coupons.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:07:14.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "RetailOrdering.MVC\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T06:07:05.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\OrderService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:04:23.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Services\\CartService.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:04:15.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "ProductDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Models\\Product\\ProductDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Models\\Product\\ProductDetailsViewModel.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Models\\Product\\ProductDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:02:42.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:01:15.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "RetailOrdering.MVC\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\deepi\\source\\repos\\RetailOrdering\\RetailOrdering.MVC\\Controllers\\CartController.cs",
+              "RelativeToolTip": "RetailOrdering.MVC\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T06:01:07.11Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

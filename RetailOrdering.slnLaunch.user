@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "RetailOrdering.API\\RetailOrdering.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "RetailOrdering.MVC\\RetailOrdering.MVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
